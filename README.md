@@ -4,10 +4,9 @@
 
 <br/><br/>
 
-<a href="https://github.com/Avinash-006/PocketInferenceKit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pocketinferencekit-dark.svg"><img src="assets/pocketinferencekit-light.svg" width="410" alt="PocketInferenceKit: Android SDK for running LLMs on-device"></picture></a>
+<a href="https://github.com/Avinash-006/INFLOW-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/inflow-dark.svg"><img src="assets/inflow-light.svg" width="824" alt="INFLOW AI: ask your documents a question and get an answer with its sources"></picture></a>
 <a href="https://github.com/Avinash-006/Velocity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/velocity-dark.svg"><img src="assets/velocity-light.svg" width="410" alt="Velocity: Stable Diffusion running locally with Core ML"></picture></a>
-<a href="https://github.com/Avinash-006/model-orchestrator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orchestrator-dark.svg"><img src="assets/orchestrator-light.svg" width="410" alt="model-orchestrator: Claude Code mod that routes work to the Claude models you pick"></picture></a>
-<a href="https://github.com/Avinash-006/omen-fans-macos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fans-dark.svg"><img src="assets/fans-light.svg" width="410" alt="omen-fans-macos: menu bar fan curves for an HP OMEN running macOS"></picture></a>
+<a href="https://github.com/Avinash-006/SwiftShare"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/swiftshare-dark.svg"><img src="assets/swiftshare-light.svg" width="410" alt="SwiftShare: send files between devices with a passkey"></picture></a>
 
 </div>
 
@@ -20,7 +19,10 @@
 
 ### Also built
 
-- [**SwiftShare**](https://github.com/Avinash-006/SwiftShare): file sharing on the web with React and Spring Boot, plus a [native Android app](https://github.com/Avinash-006/Swiftyy-kt) in Kotlin.
+- [**PocketInferenceKit**](https://github.com/Avinash-006/PocketInferenceKit): Android SDK for running LLMs on-device, with streaming chat and tool calls.
+- [**model-orchestrator**](https://github.com/Avinash-006/model-orchestrator): Claude Code mod that sends planning, subagents and naming to the Claude models you pick.
+- [**omen-fans-macos**](https://github.com/Avinash-006/omen-fans-macos): menu bar fan curves for an HP OMEN running macOS.
+- [**SwiftShare for Android**](https://github.com/Avinash-006/Swiftyy-kt): the native Kotlin version.
 - [**Yojana Rakshak**](https://github.com/Avinash-006/yr-frontend): scholarship search, recommendations and application tracking. [Try it live](https://yojanarakshak.vercel.app).
 - **Sports Event Management System**: organizing and running sports events, on Spring Boot and MySQL.
 
