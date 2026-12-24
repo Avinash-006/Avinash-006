@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Avinash. I put AI models on phones, not in the cloud. Android and iOS developer, CS undergrad at KL University."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Avinash. I build AI tools and mobile apps. Android and iOS developer, CS undergrad at KL University."></picture>
 
 <br/><br/>
 
